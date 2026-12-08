@@ -1,17 +1,3 @@
-"""
-vision.py - find colored flat shapes on a white sheet and calculate their centers.
-
-Steps done by this script:
-  1. Crop the image to the white sheet (region of interest, chosen once by two clicks)
-  2. Detect the color with HSV masks, and the shape with contour + corner count
-  3. Calculate the center of each shape with cv2.moments
-
-Usage:
-  python vision.py --live                 live webcam (keys: q quit, r new ROI, s save)
-  python vision.py image.png              one saved image
-  python vision.py --pick image.png       click on a color to print its HSV values
-  python vision.py image.png --roi 700 80 600 430 --no-show   (set ROI by numbers, no windows)
-"""
 import argparse
 import csv
 import json
