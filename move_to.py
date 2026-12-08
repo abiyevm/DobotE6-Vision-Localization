@@ -1,21 +1,13 @@
-"""Let the ROBOT go to a point (robot mm). Default = hover 40 mm above the table (no touching).
-   python move_to.py -63.75 -313.98            -> hover above the point
-   python move_to.py -63.75 -313.98 touch      -> go down and touch (marker tip on paper)
-   python move_to.py save_park                 -> remember the CURRENT arm position as the park position
-   python move_to.py park                      -> go to the park position (out of the camera's view)
-After every touch the robot goes to the park position automatically, if park.json exists.
-Keep your hand near the red emergency button. Robot must already be powered on + enabled."""
 import json, os, socket, sys, time
 
 PARK_FILE = "park.json"
 
 IP, PORT = "192.168.5.2", 29999
-RX, RY, RZ = -175.97, -5.47, 163.71      # marker pointing down (from my P5 reading)
-Z_TABLE = -11.3                           # a little below the paper (-10.5) so the marker really leaves a dot
-Z_HOVER = Z_TABLE + 40                    # 40 mm above the table
-SPEED_FAST = 60                           # percent, for moves high above the table
-SPEED_SLOW = 15                           # percent, for the last 3 cm near the paper
-
+RX, RY, RZ = -175.97, -5.47, 163.71      
+Z_TABLE = -11.3                           
+Z_HOVER = Z_TABLE + 40                   
+SPEED_FAST = 60                         
+SPEED_SLOW = 15                          
 def ask(sock, cmd, quiet=False):
     sock.settimeout(30)
     sock.sendall((cmd + "\n").encode())
