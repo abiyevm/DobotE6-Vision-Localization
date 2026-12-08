@@ -1,9 +1,3 @@
-"""AUTOMATIC calibration: the robot touches 9 known points on the white paper, one photo,
-the script finds the 9 ink dots and builds mapping.json (pixel -> robot mm). No hand guiding.
-   python auto_calibrate.py
-Offline test (no robot):  python auto_calibrate.py --photos before.png after.png
-Before you start: paper taped down, camera fixed, robot enabled (green ring) and PARKED,
-black marker, mapping.json present (the old one is only used to pick safe touch points)."""
 import json, os, shutil, socket, subprocess, sys, time
 import cv2, numpy as np
 from mapping import load_mapping, apply, fit, save_mapping
