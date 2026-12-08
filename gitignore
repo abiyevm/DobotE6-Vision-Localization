@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-captures/
-mapping_old.json
-robot_dots_old.txt
-.vscode/
-.idea/
