@@ -1,10 +1,6 @@
 # Development of a Computer Vision and DOBOT E6 Robot Integration System for Object Localization
 
-Source code for the Bachelor thesis *Development of a Computer Vision and DOBOT E6 Robot Integration System for Object Localization*.
 
-- **Author:** Mahammadali Abiyev
-- **Supervisor:** Dainius Balbonas
-- **Institution:** Vilnius University Šiauliai Academy, Software Engineering (Robotic Systems)
 
 ## Overview
 
