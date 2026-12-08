@@ -8,7 +8,7 @@ from datetime import datetime
 import cv2
 import numpy as np
 
-CAMERA_INDEX = 1            # 0 = laptop camera, 1 = USB webcam (change if needed)
+CAMERA_INDEX = 1           
 FRAME_W, FRAME_H = 1920, 1080
 ROI_FILE = "roi.json"
 CSV_FILE = "detections.csv"
