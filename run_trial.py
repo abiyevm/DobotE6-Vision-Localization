@@ -1,10 +1,3 @@
-"""One full automatic trial.
-   python run_trial.py red        (or green / blue)
-Steps: photo -> find the shape -> pixel to mm -> robot touches the center -> robot parks ->
-second photo -> measure the error -> save to results\\trials.csv
-Also saves, for every trial, the before/after photos and a figure into results\\photos\\ and logs the times.
-Offline test with two photos (no robot):  python run_trial.py green --photos before.png after.png
-Needs in this folder: capture.py, move_to.py, mapping.py, mapping.json, roi.json, park.json (optional)."""
 import csv, json, os, subprocess, sys, time
 import cv2, numpy as np
 from mapping import load_mapping, pixel_to_robot
