@@ -1,6 +1,3 @@
-"""Shows the state of the robot and tests whether it accepts commands. Does NOT move the robot.
-   python robot_status.py
-Paste the whole output into the chat."""
 import socket, time
 
 IP, PORT = "192.168.5.2", 29999
