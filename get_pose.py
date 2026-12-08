@@ -1,20 +1,8 @@
-"""Talk to the DOBOT over Ethernet (no DOBOT Studio) and read marker X, Y (mm).
-
-Run:  python get_pose.py
-Keys (type, then Enter):
-  p      power on the robot (wait ~10 s)
-  e      enable the robot (motors on)
-  d      hand-guide ON  (hold the drag button on the wrist and move the arm)
-  f      hand-guide OFF
-  (just Enter)  read the marker position and save it to robot_dots.txt
-  x      disable robot (motors off)
-  q      quit
-"""
 import re, socket
 
-ROBOT_IP = "192.168.5.2"   # if connection fails, also try 192.168.5.1
-PORT = 29999               # dashboard (control) port
-TOOL = 2                   # marker tool (X65 Y0 Z115 on the controller)
+ROBOT_IP = "192.168.5.2"  
+PORT = 29999              
+TOOL = 2
 USER = 0
 
 s = socket.create_connection((ROBOT_IP, PORT), timeout=30)
