@@ -1,11 +1,7 @@
-"""Measure how far the robot's ink dot is from each shape's center, in one photo.
-   python measure_mark.py captures\\after_blue.png            -> prints red, green, blue
-   python measure_mark.py captures\\after_blue.png label      -> also appends to results\\trials.csv
-Uses roi.json for the search box and mapping.json (if present) to convert pixels to mm."""
 import csv, json, os, sys, time
 import cv2, numpy as np
 
-SCALE = 0.4238                      # mm per pixel, fallback if no mapping.json
+SCALE = 0.4238                  
 
 def load_roi():
     try:
