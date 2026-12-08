@@ -1,7 +1,3 @@
-"""Convert the 3 detected shape centers (pixels) to robot mm using mapping.json.
-Usage:  python predict.py            (uses the three centers typed below)
-        python predict.py 961.9 189.7   (any single pixel point)
-"""
 import sys
 from mapping import load_mapping, pixel_to_robot
 
