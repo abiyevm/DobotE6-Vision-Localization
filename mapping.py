@@ -1,23 +1,3 @@
-"""
-mapping.py - link camera pixels to robot coordinates (mm) for a flat table.
-
-1) Calibrate (once, after the camera is fixed and does not move any more):
-     python mapping.py calibrate frame.png
-   - Click each reference dot in the image (P1, P2, P3, ...). The click snaps to the dot center.
-   - Press ENTER (or ESC) when done. Then type the robot X Y in mm of the SAME dot
-     (marker tip touching the dot, read from DOBOT Studio, same coordinate system you will
-     use for the move commands).
-   - Needs 3 points (exact fit) - use 4 or more so the program can show the error.
-
-2) Check (use dots that were NOT used for the calibration):
-     python mapping.py check frame.png
-   Same clicking and typing, but it only prints how far the prediction is from the robot value.
-
-3) In your own code:
-     from mapping import load_mapping, pixel_to_robot
-     m = load_mapping()
-     x_mm, y_mm = pixel_to_robot(m, cx, cy)       # cx, cy from vision.py
-"""
 import json
 import sys
 
